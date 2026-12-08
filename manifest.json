@@ -1,0 +1,13 @@
+{
+  "name": "Music Library",
+  "short_name": "Music",
+  "start_url": "phone.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ece9d8",
+  "theme_color": "#0a56d6",
+  "icons": [
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
